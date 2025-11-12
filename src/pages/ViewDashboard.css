@@ -1,0 +1,52 @@
+.view-dashboard {
+  width: 100%;
+}
+
+.back-button {
+  padding: 10px 20px;
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-family: inherit;
+  margin-bottom: 24px;
+}
+
+.back-button:hover {
+  background-color: #5a6268;
+}
+
+.back-button:active {
+  transform: scale(0.98);
+}
+
+.view-dashboard h2 {
+  margin: 0 0 16px 0;
+  font-size: 28px;
+  color: #333;
+}
+
+.view-dashboard > p {
+  margin: 0 0 32px 0;
+  color: #666;
+  font-size: 16px;
+}
+
+.dashboard-placeholder {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-placeholder p {
+  margin: 0;
+  color: #999;
+  font-size: 16px;
+}
+
