@@ -6,7 +6,7 @@ const ViewDashboard = () => {
   const navigate = useNavigate();
 
   const handleBack = () => {
-    navigate('/dashboard');
+    navigate('/admin');
   };
 
   return (

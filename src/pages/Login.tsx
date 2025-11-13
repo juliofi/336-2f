@@ -21,7 +21,7 @@ const Login = () => {
 
     const success = login(email, password);
     if (success) {
-      navigate('/dashboard');
+      navigate('/admin');
     } else {
       setError('Erro ao fazer login');
     }

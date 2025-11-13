@@ -1,6 +1,7 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider } from './contexts/AuthContext';
 import Login from './pages/Login';
+import AdminPanel from './pages/AdminPanel';
 import Dashboard from './pages/Dashboard';
 import ViewDashboard from './pages/ViewDashboard';
 import ManageNews from './pages/ManageNews';
@@ -14,6 +15,14 @@ function App() {
       <Router>
         <Routes>
           <Route path="/login" element={<Login />} />
+          <Route
+            path="/admin"
+            element={
+              <ProtectedRoute>
+                <AdminPanel />
+              </ProtectedRoute>
+            }
+          />
           <Route
             path="/dashboard"
             element={

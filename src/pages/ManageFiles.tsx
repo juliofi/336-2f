@@ -73,7 +73,7 @@ const ManageFiles = () => {
   };
 
   const handleBack = () => {
-    navigate('/dashboard');
+    navigate('/admin');
   };
 
   const toggleMenu = (id: string) => {

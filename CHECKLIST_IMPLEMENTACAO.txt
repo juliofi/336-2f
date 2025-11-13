@@ -1,0 +1,137 @@
+1. CRUD de Categorias no Dashboard
+
+Implementamos sistema completo de gerenciamento de categorias na página Dashboard.
+Criamos interface para adicionar novas categorias com input e botão de confirmação.
+Implementamos funcionalidade de edição inline de categorias com modo de edição ativado por menu de opções.
+Adicionamos funcionalidade de exclusão de categorias com confirmação através de menu dropdown.
+Integramos persistência de dados no localStorage com chave específica dashboard_categories.
+Implementamos estado vazio quando não há categorias criadas.
+✔️ Benefícios:
+Organização clara das categorias por igreja (cada usuário gerencia suas próprias categorias).
+Interface intuitiva seguindo padrão já estabelecido nas páginas de notícias e arquivos.
+Dados persistem entre sessões do usuário.
+Facilita estruturação do dashboard por categorias personalizadas.
+
+2. Estrutura de Navegação e Menu Administrativo
+
+Criamos página AdminPanel como menu principal do sistema administrativo.
+Implementamos três opções principais: Dashboard (categorias), Gerenciar Notícias e Gerenciar Arquivos.
+Configuramos rotas protegidas com ProtectedRoute para todas as páginas administrativas.
+Ajustamos fluxo de navegação: Login → AdminPanel → Páginas específicas.
+Implementamos botão Voltar em todas as páginas que retorna ao menu principal.
+✔️ Benefícios:
+Navegação clara e intuitiva entre diferentes seções do sistema.
+Separação lógica entre menu principal e funcionalidades específicas.
+Experiência de usuário consistente com botões de navegação padronizados.
+Facilita expansão futura com novas opções no menu.
+
+3. Sistema de Seleção e Visualização de Categorias
+
+Implementamos funcionalidade de clique em cards de categoria para seleção.
+Criamos estado de categoria selecionada que controla exibição do dashboard.
+Adicionamos feedback visual com destaque (borda azul e fundo diferenciado) para categoria selecionada.
+Implementamos toggle: clicar novamente na categoria selecionada fecha o dashboard.
+Prevenimos seleção acidental ao clicar no menu de opções (três pontos).
+Implementamos limpeza automática da seleção ao deletar categoria selecionada.
+✔️ Benefícios:
+Interação intuitiva para visualizar dashboard de cada categoria.
+Feedback visual claro sobre qual categoria está sendo visualizada.
+Controle preciso sobre quando o dashboard é exibido ou ocultado.
+Prevenção de ações acidentais durante edição ou uso do menu.
+
+4. Seletor de Mês para Visualização de Dados
+
+Implementamos dropdown de seleção de mês com os últimos 12 meses disponíveis.
+Criamos formatação de datas em português brasileiro (ex: Janeiro 2024).
+Configuramos valor padrão como mês atual ao carregar a página.
+Integramos seletor no cabeçalho do dashboard da categoria.
+Implementamos atualização automática dos dados ao alterar o mês selecionado.
+✔️ Benefícios:
+Análise temporal dos dados por período específico.
+Flexibilidade para comparar diferentes meses.
+Interface clara e fácil de usar para seleção de período.
+Preparado para integração com dados reais filtrados por mês.
+
+5. Dashboard de Doações (Dízimos) - Primeira Linha
+
+Implementamos card de estatísticas mostrando total de doações do mês em formato monetário brasileiro.
+Criamos detalhamento de doações separando valores de fiéis e membros da igreja.
+Integramos gráfico pizza (Pie Chart) usando biblioteca Recharts para visualização.
+Configuramos cores diferenciadas: azul (#646cff) para fiéis e verde (#4CAF50) para membros.
+Adicionamos labels com percentuais diretamente no gráfico.
+Implementamos tooltip interativo mostrando valores em R$ ao passar o mouse.
+Criamos layout responsivo com grid de 2 colunas (estatísticas à esquerda, gráfico à direita).
+✔️ Benefícios:
+Visualização clara da distribuição de doações entre fiéis e membros.
+Análise rápida do total arrecadado no período.
+Gráfico intuitivo que facilita compreensão dos dados.
+Formatação monetária adequada para contexto brasileiro.
+
+6. Dashboard de Usuários - Segunda Linha
+
+Implementamos card de estatísticas mostrando total de usuários do mês.
+Criamos detalhamento de usuários separando quantidade de fiéis e membros.
+Integramos gráfico pizza (Pie Chart) com mesma estrutura visual do gráfico de doações.
+Configuramos cores consistentes com o gráfico de doações para manter padrão visual.
+Adicionamos labels com percentuais e tooltip interativo.
+Implementamos layout responsivo alinhado com a primeira linha do dashboard.
+✔️ Benefícios:
+Visão clara da composição da comunidade (fiéis vs membros).
+Consistência visual entre diferentes métricas do dashboard.
+Análise demográfica da igreja por período.
+Interface padronizada facilita leitura e comparação.
+
+7. Sistema de Dados Mocados com Variação Temporal
+
+Implementamos geração de dados mocados baseada no mês selecionado.
+Criamos algoritmo que varia valores usando hash do mês como seed.
+Configuramos valores realistas: doações entre R$ 15.000 e R$ 20.000, usuários entre 250 e 300.
+Implementamos distribuição proporcional entre fiéis e membros que varia por mês.
+Garantimos que valores de fiéis + membros sempre somam o total (sem arredondamentos incorretos).
+Utilizamos useMemo para otimizar recálculo apenas quando mês muda.
+✔️ Benefícios:
+Dados realistas para desenvolvimento e testes sem necessidade de backend.
+Variação temporal permite testar diferentes cenários.
+Estrutura preparada para substituição fácil por dados reais da API.
+Performance otimizada com memoização de cálculos.
+
+8. Integração de Biblioteca de Gráficos Recharts
+
+Instalamos e configuramos biblioteca Recharts para visualização de dados.
+Implementamos componentes PieChart, Pie, Cell, ResponsiveContainer, Legend e Tooltip.
+Configuramos gráficos responsivos que se adaptam ao tamanho do container.
+Customizamos cores, labels e formatação de tooltips.
+Integramos legendas e labels com percentuais nos gráficos.
+✔️ Benefícios:
+Visualizações profissionais e interativas dos dados.
+Biblioteca robusta e bem mantida pela comunidade.
+Gráficos responsivos funcionam em diferentes tamanhos de tela.
+Fácil customização de aparência e comportamento.
+
+9. Estilização e Layout Responsivo do Dashboard
+
+Criamos estilos específicos para cards de estatísticas com hierarquia visual clara.
+Implementamos grid responsivo que se adapta a diferentes tamanhos de tela (2 colunas em desktop, 1 em mobile).
+Configuramos tipografia diferenciada: títulos, valores principais e detalhes.
+Adicionamos espaçamentos e sombras consistentes seguindo design system.
+Implementamos cores e contrastes adequados para legibilidade.
+Criamos media queries para experiência otimizada em dispositivos móveis.
+✔️ Benefícios:
+Interface profissional e moderna.
+Experiência consistente em diferentes dispositivos.
+Hierarquia visual clara facilita leitura rápida dos dados.
+Design escalável para adicionar novas métricas no futuro.
+
+10. Persistência e Gerenciamento de Estado
+
+Implementamos gerenciamento de estado local com useState para categorias, seleção e mês.
+Criamos funções de salvamento automático no localStorage para categorias.
+Configuramos carregamento automático de categorias ao inicializar componente.
+Implementamos sincronização entre estado React e localStorage.
+Utilizamos useMemo para otimização de cálculos de dados do dashboard.
+✔️ Benefícios:
+Dados persistem entre sessões sem necessidade de backend.
+Performance otimizada com memoização de cálculos pesados.
+Estado gerenciado de forma eficiente e previsível.
+Preparado para migração futura para estado global (Redux/Context) se necessário.
+
