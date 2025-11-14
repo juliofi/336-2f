@@ -135,3 +135,86 @@ Performance otimizada com memoização de cálculos pesados.
 Estado gerenciado de forma eficiente e previsível.
 Preparado para migração futura para estado global (Redux/Context) se necessário.
 
+11. Página de Geração de Relatórios
+
+Criamos página dedicada para geração de relatórios mensais do sistema.
+Implementamos seletor de mês com os últimos 12 meses disponíveis.
+Adicionamos botão Gerar Relatório com placeholder para implementação futura.
+Criamos seção de pré-visualização mostrando o mês selecionado.
+Integramos rota protegida /relatorio no sistema de navegação.
+Adicionamos opção Gerar Relatório no menu principal AdminPanel.
+✔️ Benefícios:
+Interface preparada para implementação futura de geração de relatórios.
+Seleção clara do período desejado para relatório.
+Estrutura escalável para adicionar diferentes tipos de relatórios.
+Experiência de usuário consistente com outras páginas do sistema.
+
+12. Sistema de Gerenciamento de Usuários
+
+Implementamos página completa de gerenciamento de usuários na rota /users.
+Criamos lista de 10 usuários mocados com dados fictícios (nomes, emails e cargos).
+Desenvolvemos tabela responsiva exibindo nome, email, cargo atual e ações.
+Implementamos funcionalidade de alteração de cargo por usuário com dropdown interativo.
+Adicionamos badge visual para identificação rápida do cargo atual.
+Criamos interface para seleção de novo cargo diretamente na tabela.
+✔️ Benefícios:
+Controle centralizado sobre usuários e seus cargos no sistema.
+Interface intuitiva para gerenciamento de permissões por usuário.
+Visualização clara da estrutura organizacional da igreja.
+Preparado para integração com sistema de autenticação real.
+
+13. CRUD Completo de Cargos
+
+Implementamos sistema completo de criação, edição e exclusão de cargos.
+Criamos interface para adicionar novos cargos com nome personalizado.
+Desenvolvemos funcionalidade de edição de cargos existentes com formulário dedicado.
+Adicionamos validação que impede exclusão de cargos em uso por usuários.
+Implementamos cargos padrão (Fiel e Membro) criados automaticamente na primeira execução.
+Criamos cards visuais para cada cargo mostrando nome e permissões associadas.
+Integramos menu de opções (três pontos) para ações de editar e deletar.
+✔️ Benefícios:
+Flexibilidade para criar cargos personalizados conforme necessidade da igreja.
+Controle granular sobre estrutura organizacional.
+Prevenção de erros ao tentar deletar cargos em uso.
+Interface clara e organizada para gerenciamento de cargos.
+
+14. Sistema de Permissões por Cargo
+
+Implementamos sistema completo de permissões com 6 opções configuráveis.
+Criamos checkboxes interativos para seleção de permissões por cargo.
+Desenvolvemos lista de permissões: Visualizar Dashboard, Gerenciar Notícias, Gerenciar Arquivos, Gerar Relatórios, Gerenciar Usuários e Gerenciar Categorias.
+Implementamos visualização das permissões em cada card de cargo.
+Adicionamos grid responsivo para organização das permissões no formulário de edição.
+Criamos sistema que permite múltiplas permissões por cargo simultaneamente.
+✔️ Benefícios:
+Controle de acesso granular e personalizado por cargo.
+Segurança através de permissões específicas para cada função.
+Flexibilidade para ajustar permissões conforme necessidade organizacional.
+Interface intuitiva para configuração de permissões.
+
+15. Persistência de Cargos e Permissões
+
+Implementamos salvamento automático de cargos e permissões no localStorage.
+Criamos chave específica users_roles para armazenamento de dados.
+Configuramos carregamento automático de cargos ao inicializar página de usuários.
+Implementamos sincronização entre estado React e localStorage.
+Desenvolvemos sistema que mantém cargos padrão quando localStorage está vazio.
+✔️ Benefícios:
+Dados de cargos e permissões persistem entre sessões.
+Configurações mantidas mesmo após fechar o navegador.
+Preparado para migração futura para backend sem mudanças na interface.
+Experiência consistente para administradores.
+
+16. Expansão do Menu Administrativo
+
+Adicionamos opção Gerar Relatório no menu principal AdminPanel.
+Integramos opção Gerenciar Usuários como quinta opção do menu administrativo.
+Mantivemos consistência visual e de navegação entre todas as opções.
+Criamos descrições claras para cada opção do menu facilitando identificação.
+Implementamos roteamento protegido para todas as novas páginas.
+✔️ Benefícios:
+Menu completo e organizado com todas as funcionalidades principais.
+Navegação intuitiva entre diferentes seções do sistema.
+Fácil expansão futura com novas funcionalidades.
+Experiência de usuário coesa em todo o sistema administrativo.
+

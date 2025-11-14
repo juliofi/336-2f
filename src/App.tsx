@@ -6,6 +6,8 @@ import Dashboard from './pages/Dashboard';
 import ViewDashboard from './pages/ViewDashboard';
 import ManageNews from './pages/ManageNews';
 import ManageFiles from './pages/ManageFiles';
+import Relatorio from './pages/Relatorio';
+import Users from './pages/Users';
 import ProtectedRoute from './components/ProtectedRoute';
 import './App.css';
 
@@ -52,6 +54,22 @@ function App() {
             element={
               <ProtectedRoute>
                 <ManageFiles />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/relatorio"
+            element={
+              <ProtectedRoute>
+                <Relatorio />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/users"
+            element={
+              <ProtectedRoute>
+                <Users />
               </ProtectedRoute>
             }
           />

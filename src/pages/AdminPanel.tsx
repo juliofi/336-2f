@@ -23,6 +23,18 @@ const AdminPanel = () => {
       title: 'Gerenciar Arquivos',
       description: 'Faça upload e gerencie arquivos',
       route: '/dashboard/files'
+    },
+    {
+      id: 'generate-report',
+      title: 'Gerar Relatório',
+      description: 'Gere relatórios mensais do sistema',
+      route: '/relatorio'
+    },
+    {
+      id: 'manage-users',
+      title: 'Gerenciar Usuários',
+      description: 'Gerencie usuários e cargos do sistema',
+      route: '/users'
     }
   ];
 
